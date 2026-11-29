@@ -1,7 +1,25 @@
 {
-  "stand": "2026-11-28T15:47:51+00:00",
+  "stand": "2026-11-29T15:50:18+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
+    {
+      "id": "18131852167895405",
+      "zeit": "2026-11-28T17:00:48+0000",
+      "art": "VIDEO",
+      "hook": "Dein Handy macht dich schlechter im Denken – auch wenn es ausgeschalte",
+      "likes": 2,
+      "kommentare": 0,
+      "thema": "staub-02-handy",
+      "saeule": "sonstiges",
+      "views": 232,
+      "reach": 177,
+      "comments": 0,
+      "shares": 0,
+      "saved": 1,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 15847,
+      "ig_reels_video_view_total_time": 2836626
+    },
     {
       "id": "18114914294132143",
       "zeit": "2026-11-27T20:51:48+0000",
@@ -11,32 +29,32 @@
       "kommentare": 0,
       "thema": "staub-01-aufschieben",
       "saeule": "sonstiges",
-      "views": 176,
-      "reach": 134,
+      "views": 233,
+      "reach": 176,
       "comments": 0,
       "shares": 0,
       "saved": 0,
-      "total_interactions": 5,
-      "ig_reels_avg_watch_time": 5500,
-      "ig_reels_video_view_total_time": 792032
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 5074,
+      "ig_reels_video_view_total_time": 974361
     },
     {
       "id": "18198740317402257",
       "zeit": "2026-11-27T14:16:14+0000",
       "art": "VIDEO",
       "hook": "Jemand hat einmal etwas Gemeines zu dir gesagt.",
-      "likes": 5,
+      "likes": 6,
       "kommentare": 1,
       "thema": "der-stein",
       "saeule": "sonstiges",
-      "views": 397,
-      "reach": 320,
+      "views": 429,
+      "reach": 347,
       "comments": 1,
       "shares": 2,
       "saved": 0,
-      "total_interactions": 10,
-      "ig_reels_avg_watch_time": 25910,
-      "ig_reels_video_view_total_time": 8602391
+      "total_interactions": 11,
+      "ig_reels_avg_watch_time": 24354,
+      "ig_reels_video_view_total_time": 8840722
     },
     {
       "id": "18439879342197645",
@@ -47,8 +65,8 @@
       "kommentare": 0,
       "thema": "dreissig-tage",
       "saeule": "sonstiges",
-      "views": 379,
-      "reach": 150,
+      "views": 380,
+      "reach": 151,
       "comments": 0,
       "shares": 0,
       "saved": 1,
@@ -65,8 +83,8 @@
       "kommentare": 1,
       "thema": "nicht-mehr-sagen",
       "saeule": "sonstiges",
-      "views": 583,
-      "reach": 263,
+      "views": 584,
+      "reach": 264,
       "comments": 1,
       "shares": 0,
       "saved": 1,
@@ -76,10 +94,6 @@
     }
   ],
   "verlauf": {
-    "2026-11-07": {
-      "reach": 454,
-      "follower_count": 2
-    },
     "2026-11-08": {
       "reach": 157,
       "follower_count": 4
@@ -158,13 +172,17 @@
     },
     "2026-11-27": {
       "reach": 360,
+      "follower_count": 3
+    },
+    "2026-11-28": {
+      "reach": 259,
       "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 298,
-    "reach:FOLLOWER": 182,
-    "views:FOLLOWER": 371,
-    "views:NON_FOLLOWER": 449
+    "reach:NON_FOLLOWER": 412,
+    "reach:FOLLOWER": 226,
+    "views:FOLLOWER": 515,
+    "views:NON_FOLLOWER": 671
   }
 }
