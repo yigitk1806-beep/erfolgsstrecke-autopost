@@ -1,24 +1,42 @@
 {
-  "stand": "2026-11-29T15:50:18+00:00",
+  "stand": "2026-11-30T19:40:49+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
+    {
+      "id": "18350646061261862",
+      "zeit": "2026-11-29T20:25:57+0000",
+      "art": "VIDEO",
+      "hook": "Keine Kamera. Kein Studio. Kein Schnittprogramm.",
+      "likes": 0,
+      "kommentare": 0,
+      "thema": "ki-video-anleitung",
+      "saeule": "sonstiges",
+      "views": 343,
+      "reach": 305,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3580,
+      "ig_reels_video_view_total_time": 1152828
+    },
     {
       "id": "18131852167895405",
       "zeit": "2026-11-28T17:00:48+0000",
       "art": "VIDEO",
       "hook": "Dein Handy macht dich schlechter im Denken – auch wenn es ausgeschalte",
-      "likes": 2,
+      "likes": 3,
       "kommentare": 0,
       "thema": "staub-02-handy",
       "saeule": "sonstiges",
-      "views": 232,
-      "reach": 177,
+      "views": 246,
+      "reach": 191,
       "comments": 0,
       "shares": 0,
       "saved": 1,
-      "total_interactions": 4,
-      "ig_reels_avg_watch_time": 15847,
-      "ig_reels_video_view_total_time": 2836626
+      "total_interactions": 6,
+      "ig_reels_avg_watch_time": 15458,
+      "ig_reels_video_view_total_time": 2998971
     },
     {
       "id": "18114914294132143",
@@ -29,14 +47,14 @@
       "kommentare": 0,
       "thema": "staub-01-aufschieben",
       "saeule": "sonstiges",
-      "views": 233,
-      "reach": 176,
+      "views": 254,
+      "reach": 193,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 5074,
-      "ig_reels_video_view_total_time": 974361
+      "ig_reels_avg_watch_time": 5021,
+      "ig_reels_video_view_total_time": 1059492
     },
     {
       "id": "18198740317402257",
@@ -47,14 +65,14 @@
       "kommentare": 1,
       "thema": "der-stein",
       "saeule": "sonstiges",
-      "views": 429,
-      "reach": 347,
+      "views": 446,
+      "reach": 357,
       "comments": 1,
       "shares": 2,
       "saved": 0,
       "total_interactions": 11,
-      "ig_reels_avg_watch_time": 24354,
-      "ig_reels_video_view_total_time": 8840722
+      "ig_reels_avg_watch_time": 23636,
+      "ig_reels_video_view_total_time": 8958358
     },
     {
       "id": "18439879342197645",
@@ -73,31 +91,9 @@
       "total_interactions": 1,
       "profile_visits": 1,
       "follows": 0
-    },
-    {
-      "id": "18112080104191409",
-      "zeit": "2026-11-08T17:03:30+0000",
-      "art": "CAROUSEL_ALBUM",
-      "hook": "7 Sätze, die du dir ab 30 abgewöhnen solltest. 🧠",
-      "likes": 4,
-      "kommentare": 1,
-      "thema": "nicht-mehr-sagen",
-      "saeule": "sonstiges",
-      "views": 584,
-      "reach": 264,
-      "comments": 1,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 6,
-      "profile_visits": 2,
-      "follows": 0
     }
   ],
   "verlauf": {
-    "2026-11-08": {
-      "reach": 157,
-      "follower_count": 4
-    },
     "2026-11-09": {
       "reach": 154,
       "follower_count": 1
@@ -176,13 +172,17 @@
     },
     "2026-11-28": {
       "reach": 259,
-      "follower_count": 0
+      "follower_count": 1
+    },
+    "2026-11-29": {
+      "reach": 330,
+      "follower_count": 1
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 412,
-    "reach:FOLLOWER": 226,
-    "views:FOLLOWER": 515,
-    "views:NON_FOLLOWER": 671
+    "reach:NON_FOLLOWER": 592,
+    "reach:FOLLOWER": 293,
+    "views:FOLLOWER": 702,
+    "views:NON_FOLLOWER": 952
   }
 }
