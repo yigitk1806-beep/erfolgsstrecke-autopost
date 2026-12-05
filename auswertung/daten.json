@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-04T15:17:45+00:00",
+  "stand": "2026-12-05T15:54:34+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -11,14 +11,14 @@
       "kommentare": 0,
       "thema": "handy-raus",
       "saeule": "sonstiges",
-      "views": 124,
-      "reach": 118,
+      "views": 128,
+      "reach": 121,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 1,
-      "ig_reels_avg_watch_time": 2801,
-      "ig_reels_video_view_total_time": 324980
+      "ig_reels_avg_watch_time": 2749,
+      "ig_reels_video_view_total_time": 329880
     },
     {
       "id": "18350646061261862",
@@ -29,14 +29,14 @@
       "kommentare": 0,
       "thema": "ki-video-anleitung",
       "saeule": "sonstiges",
-      "views": 391,
-      "reach": 344,
+      "views": 401,
+      "reach": 352,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 3542,
-      "ig_reels_video_view_total_time": 1296638
+      "ig_reels_avg_watch_time": 3529,
+      "ig_reels_video_view_total_time": 1323612
     },
     {
       "id": "18131852167895405",
@@ -47,14 +47,14 @@
       "kommentare": 0,
       "thema": "staub-02-handy",
       "saeule": "sonstiges",
-      "views": 259,
-      "reach": 205,
+      "views": 262,
+      "reach": 208,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 14829,
-      "ig_reels_video_view_total_time": 3069694
+      "ig_reels_avg_watch_time": 14662,
+      "ig_reels_video_view_total_time": 3079081
     },
     {
       "id": "18114914294132143",
@@ -65,14 +65,14 @@
       "kommentare": 0,
       "thema": "staub-01-aufschieben",
       "saeule": "sonstiges",
-      "views": 282,
-      "reach": 214,
+      "views": 283,
+      "reach": 215,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 4758,
-      "ig_reels_video_view_total_time": 1113385
+      "ig_reels_avg_watch_time": 4742,
+      "ig_reels_video_view_total_time": 1114469
     },
     {
       "id": "18198740317402257",
@@ -83,39 +83,17 @@
       "kommentare": 1,
       "thema": "der-stein",
       "saeule": "sonstiges",
-      "views": 481,
-      "reach": 386,
+      "views": 487,
+      "reach": 391,
       "comments": 1,
       "shares": 3,
       "saved": 0,
       "total_interactions": 12,
-      "ig_reels_avg_watch_time": 22568,
-      "ig_reels_video_view_total_time": 9185225
-    },
-    {
-      "id": "18439879342197645",
-      "zeit": "2026-11-13T17:02:01+0000",
-      "art": "CAROUSEL_ALBUM",
-      "hook": "5 Dinge, die du in 30 Tagen wirklich ändern kannst. 🔥",
-      "likes": 0,
-      "kommentare": 0,
-      "thema": "dreissig-tage",
-      "saeule": "sonstiges",
-      "views": 381,
-      "reach": 152,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 1,
-      "profile_visits": 1,
-      "follows": 0
+      "ig_reels_avg_watch_time": 22494,
+      "ig_reels_video_view_total_time": 9267899
     }
   ],
   "verlauf": {
-    "2026-11-13": {
-      "reach": 101,
-      "follower_count": 7
-    },
     "2026-11-14": {
       "reach": 59,
       "follower_count": 4
@@ -194,13 +172,17 @@
     },
     "2026-12-03": {
       "reach": 141,
-      "follower_count": 0
+      "follower_count": 1
+    },
+    "2026-12-04": {
+      "reach": 30,
+      "follower_count": 1
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 518,
-    "reach:FOLLOWER": 275,
-    "views:FOLLOWER": 541,
-    "views:NON_FOLLOWER": 783
+    "reach:NON_FOLLOWER": 409,
+    "reach:FOLLOWER": 221,
+    "views:NON_FOLLOWER": 572,
+    "views:FOLLOWER": 345
   }
 }
