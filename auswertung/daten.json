@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-05T15:54:34+00:00",
+  "stand": "2026-12-06T15:56:11+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -29,14 +29,14 @@
       "kommentare": 0,
       "thema": "ki-video-anleitung",
       "saeule": "sonstiges",
-      "views": 401,
-      "reach": 352,
+      "views": 403,
+      "reach": 354,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 3529,
-      "ig_reels_video_view_total_time": 1323612
+      "ig_reels_avg_watch_time": 3521,
+      "ig_reels_video_view_total_time": 1327786
     },
     {
       "id": "18131852167895405",
@@ -47,14 +47,14 @@
       "kommentare": 0,
       "thema": "staub-02-handy",
       "saeule": "sonstiges",
-      "views": 262,
-      "reach": 208,
+      "views": 263,
+      "reach": 209,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 14662,
-      "ig_reels_video_view_total_time": 3079081
+      "ig_reels_avg_watch_time": 14604,
+      "ig_reels_video_view_total_time": 3081591
     },
     {
       "id": "18114914294132143",
@@ -65,39 +65,35 @@
       "kommentare": 0,
       "thema": "staub-01-aufschieben",
       "saeule": "sonstiges",
-      "views": 283,
-      "reach": 215,
+      "views": 302,
+      "reach": 225,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 6,
-      "ig_reels_avg_watch_time": 4742,
-      "ig_reels_video_view_total_time": 1114469
+      "ig_reels_avg_watch_time": 4841,
+      "ig_reels_video_view_total_time": 1186069
     },
     {
       "id": "18198740317402257",
       "zeit": "2026-11-27T14:16:14+0000",
       "art": "VIDEO",
       "hook": "Jemand hat einmal etwas Gemeines zu dir gesagt.",
-      "likes": 6,
+      "likes": 7,
       "kommentare": 1,
       "thema": "der-stein",
       "saeule": "sonstiges",
-      "views": 487,
-      "reach": 391,
+      "views": 498,
+      "reach": 400,
       "comments": 1,
       "shares": 3,
       "saved": 0,
-      "total_interactions": 12,
-      "ig_reels_avg_watch_time": 22494,
-      "ig_reels_video_view_total_time": 9267899
+      "total_interactions": 13,
+      "ig_reels_avg_watch_time": 22300,
+      "ig_reels_video_view_total_time": 9366065
     }
   ],
   "verlauf": {
-    "2026-11-14": {
-      "reach": 59,
-      "follower_count": 4
-    },
     "2026-11-15": {
       "reach": 49,
       "follower_count": 2
@@ -177,12 +173,16 @@
     "2026-12-04": {
       "reach": 30,
       "follower_count": 1
+    },
+    "2026-12-05": {
+      "reach": 37,
+      "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 409,
-    "reach:FOLLOWER": 221,
-    "views:NON_FOLLOWER": 572,
-    "views:FOLLOWER": 345
+    "reach:NON_FOLLOWER": 231,
+    "reach:FOLLOWER": 141,
+    "views:NON_FOLLOWER": 317,
+    "views:FOLLOWER": 202
   }
 }
