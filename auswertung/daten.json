@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-09T21:37:26+00:00",
+  "stand": "2026-12-10T23:26:56+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -7,18 +7,18 @@
       "zeit": "2026-12-09T09:09:48+0000",
       "art": "VIDEO",
       "hook": "Dein Comeback muss Legendär werden. #erfolg #legend",
-      "likes": 12,
+      "likes": 14,
       "kommentare": 0,
       "thema": null,
       "saeule": null,
-      "views": 328,
-      "reach": 283,
+      "views": 398,
+      "reach": 340,
       "comments": 0,
-      "shares": 7,
-      "saved": 3,
-      "total_interactions": 24,
-      "ig_reels_avg_watch_time": 6287,
-      "ig_reels_video_view_total_time": 1760438
+      "shares": 8,
+      "saved": 5,
+      "total_interactions": 29,
+      "ig_reels_avg_watch_time": 6380,
+      "ig_reels_video_view_total_time": 2182177
     },
     {
       "id": "17900416446415752",
@@ -47,14 +47,14 @@
       "kommentare": 0,
       "thema": "ki-video-anleitung",
       "saeule": "sonstiges",
-      "views": 418,
-      "reach": 363,
+      "views": 419,
+      "reach": 365,
       "comments": 0,
       "shares": 0,
       "saved": 0,
       "total_interactions": 3,
-      "ig_reels_avg_watch_time": 3472,
-      "ig_reels_video_view_total_time": 1357719
+      "ig_reels_avg_watch_time": 3464,
+      "ig_reels_video_view_total_time": 1357898
     },
     {
       "id": "18131852167895405",
@@ -65,57 +65,53 @@
       "kommentare": 0,
       "thema": "staub-02-handy",
       "saeule": "sonstiges",
-      "views": 281,
-      "reach": 222,
+      "views": 283,
+      "reach": 224,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 14195,
-      "ig_reels_video_view_total_time": 3194042
+      "ig_reels_avg_watch_time": 14295,
+      "ig_reels_video_view_total_time": 3245157
     },
     {
       "id": "18114914294132143",
       "zeit": "2026-11-27T20:51:48+0000",
       "art": "VIDEO",
       "hook": "Aufschieben ist kein Zeitproblem. Es ist ein Gefühlsproblem.",
-      "likes": 3,
+      "likes": 4,
       "kommentare": 0,
       "thema": "staub-01-aufschieben",
       "saeule": "sonstiges",
-      "views": 310,
-      "reach": 231,
+      "views": 315,
+      "reach": 234,
       "comments": 0,
       "shares": 0,
-      "saved": 1,
-      "total_interactions": 7,
-      "ig_reels_avg_watch_time": 4770,
-      "ig_reels_video_view_total_time": 1211635
+      "saved": 2,
+      "total_interactions": 9,
+      "ig_reels_avg_watch_time": 4977,
+      "ig_reels_video_view_total_time": 1279128
     },
     {
       "id": "18198740317402257",
       "zeit": "2026-11-27T14:16:14+0000",
       "art": "VIDEO",
       "hook": "Jemand hat einmal etwas Gemeines zu dir gesagt.",
-      "likes": 9,
+      "likes": 10,
       "kommentare": 1,
       "thema": "der-stein",
       "saeule": "sonstiges",
-      "views": 527,
-      "reach": 415,
+      "views": 535,
+      "reach": 419,
       "comments": 1,
       "shares": 3,
-      "saved": 1,
-      "total_interactions": 16,
-      "ig_reels_avg_watch_time": 21739,
-      "ig_reels_video_view_total_time": 9587192
+      "saved": 2,
+      "total_interactions": 18,
+      "ig_reels_avg_watch_time": 21774,
+      "ig_reels_video_view_total_time": 9711620
     }
   ],
   "verlauf": {
-    "2026-11-18": {
-      "reach": 36,
-      "follower_count": 0
-    },
     "2026-11-19": {
       "reach": 49,
       "follower_count": 4
@@ -195,12 +191,16 @@
     "2026-12-08": {
       "reach": 31,
       "follower_count": 3
+    },
+    "2026-12-09": {
+      "reach": 349,
+      "follower_count": 3
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 438,
-    "reach:FOLLOWER": 165,
-    "views:FOLLOWER": 294,
-    "views:NON_FOLLOWER": 589
+    "reach:NON_FOLLOWER": 331,
+    "reach:FOLLOWER": 208,
+    "views:NON_FOLLOWER": 492,
+    "views:FOLLOWER": 377
   }
 }
