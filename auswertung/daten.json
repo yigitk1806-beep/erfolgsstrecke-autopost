@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-15T02:34:24+00:00",
+  "stand": "2026-12-16T02:36:01+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -11,14 +11,14 @@
       "kommentare": 0,
       "thema": null,
       "saeule": null,
-      "views": 447,
-      "reach": 372,
+      "views": 451,
+      "reach": 377,
       "comments": 0,
       "shares": 8,
       "saved": 6,
       "total_interactions": 32,
-      "ig_reels_avg_watch_time": 6029,
-      "ig_reels_video_view_total_time": 2279019
+      "ig_reels_avg_watch_time": 5984,
+      "ig_reels_video_view_total_time": 2285956
     },
     {
       "id": "17900416446415752",
@@ -48,7 +48,7 @@
       "thema": "ki-video-anleitung",
       "saeule": "sonstiges",
       "views": 433,
-      "reach": 375,
+      "reach": 377,
       "comments": 0,
       "shares": 0,
       "saved": 0,
@@ -65,14 +65,14 @@
       "kommentare": 0,
       "thema": "staub-02-handy",
       "saeule": "sonstiges",
-      "views": 284,
-      "reach": 225,
+      "views": 285,
+      "reach": 226,
       "comments": 0,
       "shares": 0,
       "saved": 1,
       "total_interactions": 7,
-      "ig_reels_avg_watch_time": 14244,
-      "ig_reels_video_view_total_time": 3247812
+      "ig_reels_avg_watch_time": 14314,
+      "ig_reels_video_view_total_time": 3278133
     },
     {
       "id": "18114914294132143",
@@ -112,10 +112,6 @@
     }
   ],
   "verlauf": {
-    "2026-11-24": {
-      "reach": 15,
-      "follower_count": 1
-    },
     "2026-11-25": {
       "reach": 17,
       "follower_count": 2
@@ -193,14 +189,18 @@
       "follower_count": 1
     },
     "2026-12-14": {
-      "reach": 32,
+      "reach": 35,
+      "follower_count": 1
+    },
+    "2026-12-15": {
+      "reach": 29,
       "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 350,
-    "reach:FOLLOWER": 207,
+    "reach:NON_FOLLOWER": 349,
+    "reach:FOLLOWER": 211,
     "views:FOLLOWER": 285,
-    "views:NON_FOLLOWER": 490
+    "views:NON_FOLLOWER": 483
   }
 }
