@@ -1,36 +1,37 @@
 # Zahlen @erfolgsstrecke
-Stand: 16.12.2026 17:32 UTC · letzte 21 Tage
+Stand: 17.12.2026 13:42 UTC · letzte 21 Tage
 
 ## Beiträge
 
 | Zeit | Art | Aufrufe | Reichweite | Likes | Komm. | Geteilt | Gesp. | Profil | Follows | Watchtime | Aufhänger |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 09.12. 11:09 | Reel | 453 | 379 | 15 | 0 | 8 | 6 | - | - | 6.0s | Dein Comeback muss Legendär werden. #erfolg #legend |
+| 09.12. 11:09 | Reel | 456 | 381 | 15 | 0 | 8 | 6 | - | - | 5.9s | Dein Comeback muss Legendär werden. #erfolg #legend |
 | 03.12. 20:02 | Reel | 129 | 123 | 0 | 0 | 0 | 1 | - | - | 2.8s | Schreib ABEND in die Kommentare, wenn du es heute testest. |
 | 29.11. 22:25 | Reel | 433 | 377 | 1 | 0 | 0 | 0 | - | - | 3.4s | Keine Kamera. Kein Studio. Kein Schnittprogramm. |
 | 28.11. 19:00 | Reel | 285 | 226 | 4 | 0 | 0 | 1 | - | - | 14.3s | Dein Handy macht dich schlechter im Denken – auch wenn es ausgeschalte |
 | 27.11. 22:51 | Reel | 316 | 235 | 4 | 0 | 0 | 2 | - | - | 5.0s | Aufschieben ist kein Zeitproblem. Es ist ein Gefühlsproblem. |
-| 27.11. 16:16 | Reel | 537 | 420 | 10 | 1 | 3 | 2 | - | - | 21.7s | Jemand hat einmal etwas Gemeines zu dir gesagt. |
+| 27.11. 16:16 | Reel | 537 | 422 | 10 | 1 | 3 | 2 | - | - | 21.7s | Jemand hat einmal etwas Gemeines zu dir gesagt. |
 
 ## Themensäulen (Schnitt pro Beitrag)
 
 | Säule | Beiträge | Aufrufe | Reichweite | Geteilt | Gespeichert | Profilbesuche |
 |---|---|---|---|---|---|---|
-| sonstiges | 5 | 340.0 | 276.2 | 0.6 | 1.2 | - |
+| sonstiges | 5 | 340.0 | 276.6 | 0.6 | 1.2 | - |
 
 ## Woher die Reichweite kommt (7 Tage)
 
 | Quelle | Wert |
 |---|---|
-| reach:FOLLOWER | 75 |
-| reach:NON_FOLLOWER | 151 |
-| views:FOLLOWER | 93 |
-| views:NON_FOLLOWER | 189 |
+| reach:FOLLOWER | 50 |
+| reach:NON_FOLLOWER | 148 |
+| views:FOLLOWER | 56 |
+| views:NON_FOLLOWER | 179 |
 
 ## Konto pro Tag
 
 | Tag | Aufrufe | Reichweite | Follower-Zuwachs |
 |---|---|---|---|
+| 2026-12-16 | - | 27 | 0 |
 | 2026-12-15 | - | 32 | 1 |
 | 2026-12-14 | - | 35 | 1 |
 | 2026-12-13 | - | 37 | 1 |
@@ -51,4 +52,3 @@ Stand: 16.12.2026 17:32 UTC · letzte 21 Tage
 | 2026-11-28 | - | 259 | 1 |
 | 2026-11-27 | - | 360 | 3 |
 | 2026-11-26 | - | 16 | 3 |
-| 2026-11-25 | - | 17 | 2 |
