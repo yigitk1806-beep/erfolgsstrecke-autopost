@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-19T12:43:36+00:00",
+  "stand": "2026-12-20T12:48:02+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -11,14 +11,14 @@
       "kommentare": 0,
       "thema": null,
       "saeule": null,
-      "views": 461,
-      "reach": 386,
+      "views": 467,
+      "reach": 391,
       "comments": 0,
       "shares": 8,
       "saved": 6,
       "total_interactions": 32,
-      "ig_reels_avg_watch_time": 5893,
-      "ig_reels_video_view_total_time": 2310354
+      "ig_reels_avg_watch_time": 5854,
+      "ig_reels_video_view_total_time": 2324139
     },
     {
       "id": "17900416446415752",
@@ -55,31 +55,9 @@
       "total_interactions": 3,
       "ig_reels_avg_watch_time": 3434,
       "ig_reels_video_view_total_time": 1380550
-    },
-    {
-      "id": "18131852167895405",
-      "zeit": "2026-11-28T17:00:48+0000",
-      "art": "VIDEO",
-      "hook": "Dein Handy macht dich schlechter im Denken – auch wenn es ausgeschalte",
-      "likes": 4,
-      "kommentare": 0,
-      "thema": "staub-02-handy",
-      "saeule": "sonstiges",
-      "views": 285,
-      "reach": 226,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 7,
-      "ig_reels_avg_watch_time": 14314,
-      "ig_reels_video_view_total_time": 3278133
     }
   ],
   "verlauf": {
-    "2026-11-28": {
-      "reach": 259,
-      "follower_count": 1
-    },
     "2026-11-29": {
       "reach": 330,
       "follower_count": 1
@@ -158,13 +136,17 @@
     },
     "2026-12-18": {
       "reach": 42,
+      "follower_count": 2
+    },
+    "2026-12-19": {
+      "reach": 21,
       "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 150,
-    "reach:FOLLOWER": 35,
-    "views:NON_FOLLOWER": 180,
-    "views:FOLLOWER": 46
+    "reach:FOLLOWER": 32,
+    "reach:NON_FOLLOWER": 143,
+    "views:NON_FOLLOWER": 174,
+    "views:FOLLOWER": 40
   }
 }

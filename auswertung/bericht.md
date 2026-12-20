@@ -1,35 +1,35 @@
 # Zahlen @erfolgsstrecke
-Stand: 19.12.2026 12:43 UTC · letzte 21 Tage
+Stand: 20.12.2026 12:48 UTC · letzte 21 Tage
 
 ## Beiträge
 
 | Zeit | Art | Aufrufe | Reichweite | Likes | Komm. | Geteilt | Gesp. | Profil | Follows | Watchtime | Aufhänger |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 09.12. 11:09 | Reel | 461 | 386 | 15 | 0 | 8 | 6 | - | - | 5.9s | Dein Comeback muss Legendär werden. #erfolg #legend |
+| 09.12. 11:09 | Reel | 467 | 391 | 15 | 0 | 8 | 6 | - | - | 5.9s | Dein Comeback muss Legendär werden. #erfolg #legend |
 | 03.12. 20:02 | Reel | 129 | 123 | 0 | 0 | 0 | 1 | - | - | 2.8s | Schreib ABEND in die Kommentare, wenn du es heute testest. |
 | 29.11. 22:25 | Reel | 433 | 377 | 1 | 0 | 0 | 0 | - | - | 3.4s | Keine Kamera. Kein Studio. Kein Schnittprogramm. |
-| 28.11. 19:00 | Reel | 285 | 226 | 4 | 0 | 0 | 1 | - | - | 14.3s | Dein Handy macht dich schlechter im Denken – auch wenn es ausgeschalte |
 
 ## Themensäulen (Schnitt pro Beitrag)
 
 | Säule | Beiträge | Aufrufe | Reichweite | Geteilt | Gespeichert | Profilbesuche |
 |---|---|---|---|---|---|---|
-| sonstiges | 3 | 282.3 | 242.0 | 0.0 | 0.7 | - |
+| sonstiges | 2 | 281.0 | 250.0 | 0.0 | 0.5 | - |
 
 ## Woher die Reichweite kommt (7 Tage)
 
 | Quelle | Wert |
 |---|---|
-| reach:FOLLOWER | 35 |
-| reach:NON_FOLLOWER | 150 |
-| views:FOLLOWER | 46 |
-| views:NON_FOLLOWER | 180 |
+| reach:FOLLOWER | 32 |
+| reach:NON_FOLLOWER | 143 |
+| views:FOLLOWER | 40 |
+| views:NON_FOLLOWER | 174 |
 
 ## Konto pro Tag
 
 | Tag | Aufrufe | Reichweite | Follower-Zuwachs |
 |---|---|---|---|
-| 2026-12-18 | - | 42 | 0 |
+| 2026-12-19 | - | 21 | 0 |
+| 2026-12-18 | - | 42 | 2 |
 | 2026-12-17 | - | 21 | 2 |
 | 2026-12-16 | - | 27 | 0 |
 | 2026-12-15 | - | 32 | 1 |
@@ -49,4 +49,3 @@ Stand: 19.12.2026 12:43 UTC · letzte 21 Tage
 | 2026-12-01 | - | 50 | 3 |
 | 2026-11-30 | - | 93 | 2 |
 | 2026-11-29 | - | 330 | 1 |
-| 2026-11-28 | - | 259 | 1 |
