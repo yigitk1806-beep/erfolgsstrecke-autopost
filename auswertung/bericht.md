@@ -1,11 +1,11 @@
 # Zahlen @erfolgsstrecke
-Stand: 21.12.2026 16:05 UTC · letzte 21 Tage
+Stand: 22.12.2026 14:32 UTC · letzte 21 Tage
 
 ## Beiträge
 
 | Zeit | Art | Aufrufe | Reichweite | Likes | Komm. | Geteilt | Gesp. | Profil | Follows | Watchtime | Aufhänger |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 09.12. 11:09 | Reel | 477 | 400 | 15 | 0 | 8 | 6 | - | - | 5.8s | Dein Comeback muss Legendär werden. #erfolg #legend |
+| 09.12. 11:09 | Reel | 480 | 403 | 15 | 0 | 8 | 6 | - | - | 5.9s | Dein Comeback muss Legendär werden. #erfolg #legend |
 | 03.12. 20:02 | Reel | 129 | 123 | 0 | 0 | 0 | 1 | - | - | 2.8s | Schreib ABEND in die Kommentare, wenn du es heute testest. |
 
 ## Themensäulen (Schnitt pro Beitrag)
@@ -18,15 +18,16 @@ Stand: 21.12.2026 16:05 UTC · letzte 21 Tage
 
 | Quelle | Wert |
 |---|---|
-| reach:FOLLOWER | 28 |
-| reach:NON_FOLLOWER | 141 |
-| views:FOLLOWER | 33 |
-| views:NON_FOLLOWER | 168 |
+| reach:FOLLOWER | 26 |
+| reach:NON_FOLLOWER | 134 |
+| views:FOLLOWER | 28 |
+| views:NON_FOLLOWER | 165 |
 
 ## Konto pro Tag
 
 | Tag | Aufrufe | Reichweite | Follower-Zuwachs |
 |---|---|---|---|
+| 2026-12-21 | - | 18 | 0 |
 | 2026-12-20 | - | 35 | 4 |
 | 2026-12-19 | - | 21 | 0 |
 | 2026-12-18 | - | 42 | 2 |
@@ -47,4 +48,3 @@ Stand: 21.12.2026 16:05 UTC · letzte 21 Tage
 | 2026-12-03 | - | 141 | 1 |
 | 2026-12-02 | - | 33 | 1 |
 | 2026-12-01 | - | 50 | 3 |
-| 2026-11-30 | - | 93 | 2 |
