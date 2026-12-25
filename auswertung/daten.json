@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-24T14:18:07+00:00",
+  "stand": "2026-12-25T14:14:47+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -19,31 +19,9 @@
       "total_interactions": 32,
       "ig_reels_avg_watch_time": 5858,
       "ig_reels_video_view_total_time": 2396108
-    },
-    {
-      "id": "17900416446415752",
-      "zeit": "2026-12-03T18:02:04+0000",
-      "art": "VIDEO",
-      "hook": "Schreib ABEND in die Kommentare, wenn du es heute testest.",
-      "likes": 0,
-      "kommentare": 0,
-      "thema": "handy-raus",
-      "saeule": "sonstiges",
-      "views": 129,
-      "reach": 123,
-      "comments": 0,
-      "shares": 0,
-      "saved": 1,
-      "total_interactions": 1,
-      "ig_reels_avg_watch_time": 2783,
-      "ig_reels_video_view_total_time": 336831
     }
   ],
   "verlauf": {
-    "2026-12-03": {
-      "reach": 141,
-      "follower_count": 1
-    },
     "2026-12-04": {
       "reach": 30,
       "follower_count": 1
@@ -122,13 +100,17 @@
     },
     "2026-12-23": {
       "reach": 34,
+      "follower_count": 3
+    },
+    "2026-12-24": {
+      "reach": 28,
       "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:FOLLOWER": 21,
-    "reach:NON_FOLLOWER": 162,
-    "views:NON_FOLLOWER": 194,
-    "views:FOLLOWER": 25
+    "reach:FOLLOWER": 17,
+    "reach:NON_FOLLOWER": 156,
+    "views:FOLLOWER": 17,
+    "views:NON_FOLLOWER": 189
   }
 }
