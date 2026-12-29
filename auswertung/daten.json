@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-28T17:10:49+00:00",
+  "stand": "2026-12-29T15:23:07+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [
     {
@@ -17,15 +17,11 @@
       "shares": 8,
       "saved": 6,
       "total_interactions": 32,
-      "ig_reels_avg_watch_time": 5846,
-      "ig_reels_video_view_total_time": 2396994
+      "ig_reels_avg_watch_time": 5839,
+      "ig_reels_video_view_total_time": 2399932
     }
   ],
   "verlauf": {
-    "2026-12-07": {
-      "reach": 42,
-      "follower_count": 3
-    },
     "2026-12-08": {
       "reach": 31,
       "follower_count": 3
@@ -105,12 +101,16 @@
     "2026-12-27": {
       "reach": 32,
       "follower_count": 0
+    },
+    "2026-12-28": {
+      "reach": 34,
+      "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 184,
-    "reach:FOLLOWER": 6,
-    "views:FOLLOWER": 13,
-    "views:NON_FOLLOWER": 232
+    "reach:NON_FOLLOWER": 190,
+    "reach:FOLLOWER": 8,
+    "views:FOLLOWER": 15,
+    "views:NON_FOLLOWER": 239
   }
 }
