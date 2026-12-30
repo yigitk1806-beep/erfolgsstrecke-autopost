@@ -1,31 +1,8 @@
 {
-  "stand": "2026-12-29T15:23:07+00:00",
+  "stand": "2026-12-30T14:40:05+00:00",
   "konto": "erfolgsstrecke",
-  "beitraege": [
-    {
-      "id": "18645304303001136",
-      "zeit": "2026-12-09T09:09:48+0000",
-      "art": "VIDEO",
-      "hook": "Dein Comeback muss Legendär werden. #erfolg #legend",
-      "likes": 15,
-      "kommentare": 0,
-      "thema": null,
-      "saeule": null,
-      "views": 481,
-      "reach": 404,
-      "comments": 0,
-      "shares": 8,
-      "saved": 6,
-      "total_interactions": 32,
-      "ig_reels_avg_watch_time": 5839,
-      "ig_reels_video_view_total_time": 2399932
-    }
-  ],
+  "beitraege": [],
   "verlauf": {
-    "2026-12-08": {
-      "reach": 31,
-      "follower_count": 3
-    },
     "2026-12-09": {
       "reach": 349,
       "follower_count": 3
@@ -104,13 +81,17 @@
     },
     "2026-12-28": {
       "reach": 34,
+      "follower_count": 1
+    },
+    "2026-12-29": {
+      "reach": 36,
       "follower_count": 0
     }
   },
   "herkunft_7_tage": {
-    "reach:NON_FOLLOWER": 190,
-    "reach:FOLLOWER": 8,
-    "views:FOLLOWER": 15,
-    "views:NON_FOLLOWER": 239
+    "reach:NON_FOLLOWER": 186,
+    "reach:FOLLOWER": 9,
+    "views:FOLLOWER": 16,
+    "views:NON_FOLLOWER": 224
   }
 }

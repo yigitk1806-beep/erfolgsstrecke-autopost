@@ -1,5 +1,5 @@
 # Was funktioniert bei @erfolgsstrecke
-Stand: 29.12.2026 15:23 · Grundlage: 1 Beiträge
+Stand: 30.12.2026 14:40 · Grundlage: 0 Beiträge
 
 ## Nach Bauplan
 
@@ -10,7 +10,6 @@ Stand: 29.12.2026 15:23 · Grundlage: 1 Beiträge
 
 | | Beiträge | Aufrufe | Reichweite | Geteilt je 100 | Gespeichert je 100 | Profil je 100 |
 |---|---|---|---|---|---|---|
-| VIDEO | 1 | 481.0 | 404.0 | 2.0 | 1.5 | - |
 
 ## Nach Thema
 
@@ -20,4 +19,3 @@ Stand: 29.12.2026 15:23 · Grundlage: 1 Beiträge
 ## Was daraus folgt
 
 - Noch zu wenig Daten pro Bauplan. Erst ab zwei Beiträgen je Bauplan wird daraus ein Muster.
-- **Format:** „VIDEO“ liegt vorn (481.0 Aufrufe im Schnitt).
