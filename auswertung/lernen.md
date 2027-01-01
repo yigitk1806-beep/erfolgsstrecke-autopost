@@ -1,5 +1,5 @@
 # Was funktioniert bei @erfolgsstrecke
-Stand: 31.12.2026 14:51 · Grundlage: 0 Beiträge
+Stand: 01.01.2027 15:18 · Grundlage: 0 Beiträge
 
 ## Nach Bauplan
 
