@@ -1,5 +1,5 @@
 # Zahlen @erfolgsstrecke
-Stand: 01.01.2027 15:18 UTC · letzte 21 Tage
+Stand: 02.01.2027 13:59 UTC · letzte 21 Tage
 
 ## Beiträge
 
@@ -11,14 +11,15 @@ Stand: 01.01.2027 15:18 UTC · letzte 21 Tage
 | Quelle | Wert |
 |---|---|
 | reach:FOLLOWER | 12 |
-| reach:NON_FOLLOWER | 178 |
+| reach:NON_FOLLOWER | 195 |
 | views:FOLLOWER | 19 |
-| views:NON_FOLLOWER | 236 |
+| views:NON_FOLLOWER | 257 |
 
 ## Konto pro Tag
 
 | Tag | Aufrufe | Reichweite | Follower-Zuwachs |
 |---|---|---|---|
+| 2027-01-01 | - | 45 | 0 |
 | 2026-12-31 | - | 28 | 2 |
 | 2026-12-30 | - | 28 | 3 |
 | 2026-12-29 | - | 36 | 2 |
@@ -39,4 +40,3 @@ Stand: 01.01.2027 15:18 UTC · letzte 21 Tage
 | 2026-12-14 | - | 35 | 1 |
 | 2026-12-13 | - | 37 | 1 |
 | 2026-12-12 | - | 33 | 3 |
-| 2026-12-11 | - | 42 | 1 |

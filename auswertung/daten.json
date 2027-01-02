@@ -1,12 +1,8 @@
 {
-  "stand": "2027-01-01T15:18:38+00:00",
+  "stand": "2027-01-02T13:59:50+00:00",
   "konto": "erfolgsstrecke",
   "beitraege": [],
   "verlauf": {
-    "2026-12-11": {
-      "reach": 42,
-      "follower_count": 1
-    },
     "2026-12-12": {
       "reach": 33,
       "follower_count": 3
@@ -86,12 +82,16 @@
     "2026-12-31": {
       "reach": 28,
       "follower_count": 2
+    },
+    "2027-01-01": {
+      "reach": 45,
+      "follower_count": 0
     }
   },
   "herkunft_7_tage": {
+    "reach:NON_FOLLOWER": 195,
     "reach:FOLLOWER": 12,
-    "reach:NON_FOLLOWER": 178,
     "views:FOLLOWER": 19,
-    "views:NON_FOLLOWER": 236
+    "views:NON_FOLLOWER": 257
   }
 }
